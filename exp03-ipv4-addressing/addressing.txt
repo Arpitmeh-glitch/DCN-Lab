@@ -1,0 +1,25 @@
+IPv4 Classful Addressing - Cisco Packet Tracer
+
+CLASS A
+Subnet Mask: 255.0.0.0
+Network: Class A private addressing
+Topology: Star
+Devices: PCs connected through central switch
+
+CLASS B
+Subnet Mask: 255.255.0.0
+Network: Class B private addressing
+Topology: Star
+Devices: PCs connected through central switch
+
+CLASS C
+Subnet Mask: 255.255.255.0
+Network: Class C private addressing
+Topology: Star
+Devices: PCs connected through central switch
+
+Verification:
+Use ping between PCs belonging to the same network to verify connectivity.
+
+The experiment demonstrates IPv4 classful addressing using three independent
+networks configured in Cisco Packet Tracer.
