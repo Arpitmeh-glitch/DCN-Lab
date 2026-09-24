@@ -1,0 +1,37 @@
+Basic Network Diagnostic Commands
+
+Connectivity
+------------
+ping <host>
+tracert <host>
+pathping <host>
+
+IP Configuration
+----------------
+ipconfig
+ipconfig /all
+ipconfig /release
+ipconfig /renew
+
+Routing and Address Resolution
+------------------------------
+route print
+arp -a
+
+Connections and Ports
+---------------------
+netstat -a
+
+DNS
+---
+nslookup <domain>
+
+Interface Information
+---------------------
+netsh interface ip show config
+getmac
+hostname
+
+These commands were studied and executed for connectivity testing,
+IP configuration, routing inspection, ARP inspection, DNS resolution,
+network statistics and basic network troubleshooting.
