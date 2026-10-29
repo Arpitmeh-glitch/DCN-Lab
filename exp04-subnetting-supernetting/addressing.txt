@@ -1,0 +1,45 @@
+Subnetting and Supernetting - Cisco Packet Tracer
+
+SUBNET 1
+--------
+Network: 192.168.1.0/27
+Subnet Mask: 255.255.255.224
+
+Example host addresses:
+192.168.1.1
+192.168.1.2
+192.168.1.3
+
+
+SUBNET 2
+--------
+Network block begins at: 192.168.1.32
+Prefix: /26
+Subnet Mask: 255.255.255.192
+
+Example addresses:
+192.168.1.32
+192.168.1.33
+192.168.1.34
+
+
+SUPERNET
+--------
+Aggregated address space uses:
+
+Prefix: /21
+Subnet Mask: 255.255.248.0
+
+Network blocks studied:
+192.168.1.0
+192.168.2.0
+192.168.3.0
+
+
+OBJECTIVE
+---------
+Demonstrate subnetting by borrowing host bits to create smaller logical
+networks and supernetting/CIDR by aggregating multiple network blocks.
+
+Connectivity and network isolation were verified in Cisco Packet Tracer
+using ICMP ping tests.
