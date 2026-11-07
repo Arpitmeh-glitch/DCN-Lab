@@ -1,0 +1,93 @@
+RIPv2 Multi-Router Configuration
+
+R1
+--
+enable
+configure terminal
+hostname R1
+
+interface g0/0
+ ip address 192.168.1.1 255.255.255.0
+ no shutdown
+exit
+
+interface g0/1
+ ip address 10.0.12.1 255.255.255.252
+ no shutdown
+exit
+
+router rip
+ version 2
+ no auto-summary
+ network 192.168.1.0
+ network 10.0.0.0
+end
+
+
+R2
+--
+enable
+configure terminal
+hostname R2
+
+interface g0/0
+ ip address 10.0.12.2 255.255.255.252
+ no shutdown
+exit
+
+interface g0/1
+ ip address 10.0.23.1 255.255.255.252
+ no shutdown
+exit
+
+router rip
+ version 2
+ no auto-summary
+ network 10.0.0.0
+end
+
+
+R3
+--
+enable
+configure terminal
+hostname R3
+
+interface g0/0
+ ip address 10.0.23.2 255.255.255.252
+ no shutdown
+exit
+
+interface g0/1
+ ip address 192.168.3.1 255.255.255.0
+ no shutdown
+exit
+
+router rip
+ version 2
+ no auto-summary
+ network 10.0.0.0
+ network 192.168.3.0
+end
+
+
+PC Configuration
+----------------
+PC0: 192.168.1.10/24
+Gateway: 192.168.1.1
+
+PC1: 192.168.3.10/24
+Gateway: 192.168.3.1
+
+
+Verification
+------------
+show ip interface brief
+show ip route
+show ip protocols
+
+PC0:
+ping 192.168.3.10
+
+PC1:
+ping 192.168.1.10
