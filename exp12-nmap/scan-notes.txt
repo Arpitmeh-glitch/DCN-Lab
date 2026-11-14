@@ -1,0 +1,36 @@
+Nmap Network Scanning Experiment
+
+Environment
+-----------
+Operating System: Bazzite Linux
+Interface: wlo1
+Observed IPv4 address: 192.168.29.13/24
+
+Commands Executed
+-----------------
+ip addr
+nmap localhost
+nmap -sV 192.168.1.10
+sudo nmap -O --traceroute 192.168.1.10
+
+Observed Results
+----------------
+localhost:
+- Host reachable
+- 631/tcp open
+- Service identified as IPP
+- 999 scanned TCP ports closed
+
+192.168.1.10:
+- Target did not respond
+- Nmap reported host seemed down
+- Service fingerprinting and OS detection could not proceed
+
+Analysis
+--------
+The scanner was on 192.168.29.0/24 while the selected target was
+192.168.1.10. No response was observed from the selected target.
+
+The experiment demonstrates host discovery, basic port scanning,
+service/version detection attempts, OS detection attempts, and the
+importance of verifying network scope and target reachability.
