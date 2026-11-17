@@ -1,0 +1,28 @@
+ASSIGNMENT
+Data Communication and Networks
+Course Code: CSEG2065 | Programme: B.Tech – CSE | Semester: III
+Assignment Type: Descriptive / Essay
+Total Questions: 10
+Topics: Units I–V
+Suggested Marks: 10 marks per question; 100 marks total
+Instructions to Students
+All 10 questions are compulsory.
+Each question carries 10 marks.
+Answers must be descriptive and supported by relevant diagrams wherever necessary.
+Numerical problems must include step-by-step calculations.
+Use appropriate examples to explain protocols and networking mechanisms.
+UNIT I – BASIC COMPUTER NETWORKING AND TECHNOLOGIES
+Q1. Explain the OSI and TCP/IP reference models in detail. Compare their respective layers, functions and responsibilities. Discuss how data encapsulation and decapsulation take place during communication between two computers, with a suitable example.
+Q2. Discuss different types of computer networks (LAN, MAN, WAN and PAN) and network topologies (Bus, Star, Ring, Mesh and Hybrid). Explain their architectures, advantages, limitations and practical applications. Also discuss the role of networking devices such as hubs, switches, routers, bridges and gateways.
+UNIT II – DATA LINK LAYER: PART I
+Q3. Explain the functions of the Data Link Layer with particular reference to framing, error detection and error correction. Discuss different error detection techniques, including VRC, LRC, Checksum and CRC. Compare their working principles and effectiveness in detecting transmission errors.
+Q4. Explain the working of Hamming Code for error detection and correction with a suitable numerical example. Further, discuss Stop-and-Wait ARQ, Go-Back-N ARQ and Selective Repeat ARQ protocols. Compare their working mechanisms, efficiency and error recovery capabilities.
+UNIT III – DATA LINK LAYER: PART II
+Q5. Explain the role of the Medium Access Control (MAC) sublayer in computer networks. Discuss channel allocation techniques and multiple access protocols, including FDMA, TDMA, CSMA, CSMA/CD and CSMA/CA. Compare their working principles and explain their suitability for wired and wireless networks.
+Q6. Explain the hidden-node and exposed-node problems in wireless networks with suitable diagrams. Discuss how these problems affect network performance and how CSMA/CA and other mechanisms help mitigate them. Also explain the differences between shared Ethernet and switched Ethernet.
+UNIT IV – NETWORK LAYER
+Q7. Explain IPv4 and IPv6 addressing schemes. Discuss classful and classless addressing, subnetting, supernetting, subnet masks, network identification and broadcast addressing. Illustrate subnetting with a suitable numerical example and explain how CIDR helps in efficient IP address allocation.
+Q8. Discuss the fundamental concepts of routing and internetworking. Explain Distance Vector and Link-State Routing algorithms with suitable examples. Compare RIP, OSPF and BGP in terms of their working principles, routing metrics, scalability and applications. Also discuss the role of NAT, encapsulation and tunnelling in modern networks.
+UNIT V – TRANSPORT LAYER
+Q9. Explain the functions and services of the Transport Layer. Compare TCP and UDP with respect to connection establishment, reliability, flow control, error control and congestion control. Describe the TCP three-way handshake and connection termination process using suitable sequence diagrams. Also explain the significance of port numbers and socket addressing.
+Q10. Discuss TCP flow control and congestion control mechanisms in detail. Explain the working of the TCP sliding-window mechanism, retransmission timers, Slow Start and Congestion Avoidance algorithms. Further, discuss the major performance challenges in high-speed and long-fat networks and explain techniques such as fast segment processing, header compression and VPNs.
